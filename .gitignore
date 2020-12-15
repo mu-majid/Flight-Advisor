@@ -51,7 +51,8 @@ target/
 build/
 
 ### VS Code ###
-.vscode/
 
 ### macOS related files ###
 .DS_Store
+config.bat
+node_modules
